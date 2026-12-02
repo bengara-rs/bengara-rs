@@ -1,18 +1,24 @@
 # セキュリティの方針
 
-bengara の脆弱性を見つけたときの報告のしかたです。
 English follows the Japanese text.
+
+> **bengara は開発を終了しました（2026-12-02）。脆弱性の修正は出しません。**
+>
+> - どの版にも修正を出しません。報告をもらっても、直した版は出ません。
+> - 下の「返事の目安」と「公表の流れ」は、もう約束しません。終了する前の記録です。
+> - 本番で使っている場合は、別のフレームワークへの移行を考えてください。
 
 ## 対応する版
 
-修正を出すのは、最新の minor の版だけです。
+修正を出す版はありません。
 
-| 版         | 修正を出すか |
-|------------|--------------|
-| 0.1.x      | 出す         |
-| それより前 | 出さない     |
+| 版                 | 修正を出すか |
+|--------------------|--------------|
+| 0.1.0-alpha.1      | 出さない     |
 
 - 版の付け方は [docs/releases.md](docs/releases.md) にあります。
+
+以下は、終了する前の方針です。
 
 ## 報告のしかた
 
@@ -67,18 +73,23 @@ English follows the Japanese text.
 
 # Security Policy
 
-How to report a vulnerability in bengara.
+> **Development of bengara has ended (2026-12-02). No security fixes will be released.**
+>
+> - No version receives fixes. A report will not lead to a fixed release.
+> - The "Response Times" and "Disclosure Process" below are no longer commitments. They are kept as a record.
+> - If you run bengara in production, please consider migrating to another framework.
 
 ## Supported Versions
 
-Fixes are released for the latest minor version only.
+No version is supported.
 
-| Version | Supported |
-|---------|-----------|
-| 0.1.x   | Yes       |
-| Older   | No        |
+| Version       | Supported |
+|---------------|-----------|
+| 0.1.0-alpha.1 | No        |
 
 - How versions are numbered: [docs/releases.md](docs/releases.md) (Japanese).
+
+The sections below describe the policy before development ended.
 
 ## Reporting a Vulnerability
 
