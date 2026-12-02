@@ -2,8 +2,12 @@
 
 bengara の版の付け方と、版を上げても壊さないと約束する範囲です。Laravel の「Release Notes」に当たります。
 
+> **bengara は開発を終了しました（2026-12-02）。**
+> 0.1.0-alpha.1 が最後の版です。これより後の版は出ません。
+> 下の決まりは、終了する前の記録です。`0.1.0` も 0.2 も出ません。
+
 - 変更の中身は [CHANGELOG.md](../CHANGELOG.md) にあります。
-- いまの版は 0.1.0-alpha.1 です。[crates.io](https://crates.io/crates/bengara) に出しています。
+- 最後の版は 0.1.0-alpha.1 です。[crates.io](https://crates.io/crates/bengara) に出しています。
 - 出すクレートは `bengara`・`bengara-build`・`bengara-macros` の 3 つです。いつも同じ版で出します。
 
 ## 版の付け方
@@ -69,8 +73,8 @@ bengara-build = "0.1.0-alpha.1"
 
 ## 修正を出す版
 
-- 最新の minor だけです（0.1.x）。
-- 脆弱性の報告は [SECURITY.md](../SECURITY.md) を見てください。
+- ありません。開発を終了したので、どの版にも修正を出しません。
+- くわしくは [SECURITY.md](../SECURITY.md) を見てください。
 
 ## 非推奨
 

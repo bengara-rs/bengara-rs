@@ -1,5 +1,13 @@
 # bengara
 
+> **開発を終了しました（2026-12-02）。**
+>
+> - Laravel 公式が Rust 版の「Laravel Rust」を発表したためです（2026-12-01、ベータ版。[発表の記事](https://laravel.com/blog/introducing-laravel-for-rust)）。
+> - 新しい機能・不具合の修正・脆弱性の修正は、もう出しません。
+> - 最後の版は 0.1.0-alpha.1（試験版）です。
+>
+> 下の説明は、終了した時点の記録として残しています。
+
 Laravel と同じディレクトリ構成で、Web アプリを Rust で書けるフレームワークです。
 
 - `routes/web.rs` や `app/Http/Controllers/` に置いたファイルが、そのまま動きます。
@@ -8,7 +16,7 @@ Laravel と同じディレクトリ構成で、Web アプリを Rust で書け�
 
 > bengara は Laravel 公式とは無関係の、独立したプロジェクトです。
 
-> **脆弱性の報告は [SECURITY.md](SECURITY.md) へ。** 公開の Issue には書かないでください。
+> **脆弱性の修正も出しません。** くわしくは [SECURITY.md](SECURITY.md) にあります。
 
 ## できること
 
@@ -26,7 +34,7 @@ Laravel と同じディレクトリ構成で、Web アプリを Rust で書け�
 
 ## 動かす
 
-[crates.io](https://crates.io/crates/bengara) に公開しています。いまの版は試験版の 0.1.0-alpha.1 です。
+[crates.io](https://crates.io/crates/bengara) に公開しています。最後の版は試験版の 0.1.0-alpha.1 です。これより後の版は出ません。
 
 ```sh
 cargo new myapp && cd myapp
